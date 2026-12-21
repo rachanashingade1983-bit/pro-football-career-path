@@ -32,7 +32,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o ProPath-2.0-Foundation.zip -d 
+          unzip -o ProPath-2.0-Foundation.zip -d . 
           cp -r project/www .
           cp project/package.json .
           cp project/capacitor.config.json .

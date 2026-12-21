@@ -30,7 +30,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o ProPath-Game-Project.zip -d project
+          unzip -o ProPath-Game-Project-1.zip -d project
           cp -r project/www .
           cp project/package.json .
           cp project/capacitor.config.json .

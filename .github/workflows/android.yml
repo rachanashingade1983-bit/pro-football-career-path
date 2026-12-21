@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'ProPath-Game-Project.zip'
+      - 'ProPath-Game-Project-1.zip'
 
 jobs:
   build:

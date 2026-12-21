@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'ProPath-Game-Project-1.zip'
+      - 'ProPath-2.0-Foundation.zip'
 
 jobs:
   build:
@@ -32,7 +32,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o ProPath-Game-Project-1.zip -d project
+          unzip -o ProPath-2.0-Foundation.zip -d project
           cp -r project/www .
           cp project/package.json .
           cp project/capacitor.config.json .
